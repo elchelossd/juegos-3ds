@@ -1,0 +1,21 @@
+5000 hold B
+5200 hold -
+7500 hold DOWN
+7700 hold -
+8000 hold A
+8200 hold -
+9000 circle 100 0
+9500 hold R
+10500 shot l1
+11000 stick 60 -80
+12000 hold R+A
+12200 hold R
+13500 shot l2
+14000 circle -100 0
+14500 hold L
+15500 stick 0 0
+16000 circle 100 0
+16200 hold B+R
+17500 hold R+A
+19000 shot l3
+19500 quit

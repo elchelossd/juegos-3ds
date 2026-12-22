@@ -1,0 +1,8 @@
+build/
+build-*/
+/abuse-3ds/romfs/
+/abuse-3ds/abuse-host
+*.3dsx
+*.cia
+*.elf
+*.smdh

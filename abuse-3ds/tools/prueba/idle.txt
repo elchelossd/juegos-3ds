@@ -1,0 +1,10 @@
+5000 hold B
+5200 hold -
+20000 shot i1
+24000 shot i2
+30000 shot i3
+45000 shot i4
+46000 hold A
+46200 hold -
+48000 shot i5
+50000 quit

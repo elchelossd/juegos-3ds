@@ -1,0 +1,6 @@
+5000 hold B
+5200 hold -
+7500 hold DOWN
+7700 hold -
+8000 hold A
+8200 hold -

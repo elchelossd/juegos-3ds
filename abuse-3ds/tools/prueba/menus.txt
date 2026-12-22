@@ -1,0 +1,49 @@
+5000 hold B
+5200 hold -
+7500 hold DOWN
+7700 hold -
+8000 hold A
+8200 hold -
+10500 hold START
+10700 hold -
+12500 shot m_menu
+12600 hold B
+12800 hold -
+14000 shot m_vuelta
+14200 hold SELECT
+14400 hold -
+15000 shot m_pausa
+15200 hold A
+15400 hold -
+16000 touch 280 200
+16500 shot m_apunta
+16800 untouch
+17000 hold X
+17200 hold -
+17500 touch 60 20
+17700 untouch
+18000 hold START
+18200 hold -
+20000 touch 291 95
+20200 untouch
+20800 shot m_gamma
+21000 hold B
+21200 hold -
+22000 touch 303 120
+22200 untouch
+22800 shot m_volumen
+23000 hold B
+23200 hold -
+24000 touch 303 145
+24200 untouch
+26500 shot m_creditos
+27000 hold A
+27200 hold -
+29500 shot m_menu2
+30000 touch 303 172
+30200 untouch
+31000 shot m_salir
+31500 hold A
+31700 hold -
+33000 shot m_noquit
+33200 quit

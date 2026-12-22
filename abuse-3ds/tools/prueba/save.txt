@@ -1,0 +1,29 @@
+5000 hold B
+5200 hold -
+7500 hold DOWN
+7700 hold -
+8000 hold A
+8200 hold -
+9000 circle 100 0
+11500 circle 0 0
+12200 touch 22 60
+12400 untouch
+13500 shot s2
+13800 hold R
+14000 hold -
+15500 shot s3
+16000 hold START
+16200 hold -
+18000 touch 303 45
+18200 untouch
+19000 shot s4
+19200 touch 20 72
+19400 untouch
+21000 shot s5
+21500 hold START
+21700 hold -
+23500 shot s6
+23800 hold START
+24000 hold -
+24800 shot s7
+25000 quit

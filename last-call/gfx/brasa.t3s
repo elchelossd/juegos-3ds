@@ -1,0 +1,27 @@
+--atlas -f rgba8888 -z auto
+../art/HAIR_BACK.png
+../art/BODY.png
+../art/HEAD.png
+../art/HAIR_FRONT.png
+../art/EYES_OPEN.png
+../art/EYES_WIDE.png
+../art/EYES_HALF.png
+../art/EYES_SHUT.png
+../art/EYES_GLAD.png
+../art/EYES_WINK.png
+../art/EYES_DIZZY.png
+../art/BROW_CALM.png
+../art/BROW_ANGRY.png
+../art/BROW_SOFT.png
+../art/BROW_UP.png
+../art/M_SMIRK.png
+../art/M_SOFT.png
+../art/M_FROWN.png
+../art/M_TALK1.png
+../art/M_TALK2.png
+../art/M_LAUGH.png
+../art/M_OH.png
+../art/M_WOOZY.png
+../art/BLUSH.png
+../art/ARM.png
+../art/SWEAT.png

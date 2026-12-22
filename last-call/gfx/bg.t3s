@@ -1,0 +1,7 @@
+--atlas -f rgba8888 -z auto
+../art/BG0.png
+../art/BG1.png
+../art/BG2.png
+../art/BG3.png
+../art/BAR.png
+../art/TABLE.png

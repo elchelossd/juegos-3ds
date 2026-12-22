@@ -1,0 +1,17 @@
+--atlas -f rgba8888 -z auto
+../art/GLASS_LOW.png
+../art/GLASS_MID.png
+../art/GLASS_HIGH.png
+../art/CUP.png
+../art/SHADOW.png
+../art/GLOW.png
+../art/DISC.png
+../art/CANDLE.png
+../art/FLAME.png
+../art/COIN.png
+../art/IC_PEEK.png
+../art/IC_WATER.png
+../art/IC_DOUBLE.png
+../art/IC_ICE.png
+../art/IC_TRADE.png
+../art/IC_CANDLE.png
